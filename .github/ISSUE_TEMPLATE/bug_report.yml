@@ -37,7 +37,7 @@ body:
       description: List the steps. Name the program you were typing in, if it matters.
       placeholder: |
         1. Create a snippet with the abbreviation "addr".
-        2. Open Notepad and type "addr", then press Space.
+        2. Open Notepad and type "//addr".
         3. See the result.
     validations:
       required: true

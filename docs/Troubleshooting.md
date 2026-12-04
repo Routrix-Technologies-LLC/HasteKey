@@ -6,7 +6,7 @@ Find what's going wrong below and try the fix. Still stuck? [Ask us](#get-help).
 
 1. Check the footer. If it says **Paused**, press Ctrl+Alt+H or choose **Resume**.
 2. Check **Edit** > **Settings** > **License**. Snippets don't expand before the trial has been registered, after it ends, or with a key that couldn't be confirmed. The section says which. See [Licensing and the trial](Licensing-and-the-trial.md).
-3. Check how snippets are triggered in **Edit** > **Settings**. In the default mode you must press Space, Enter or a punctuation mark after the abbreviation. In prefix mode you must type the prefix first.
+3. Check how snippets are triggered in **Edit** > **Settings**. By default you must type the prefix `//` first, as in `//sig`. If you chose the mode without a prefix, you must press Space, Enter or a punctuation mark after the abbreviation.
 4. Check that the snippet isn't turned off (it shows **Off**) and not marked **Blocked**. See [Importing and exporting](Importing-and-exporting.md) and [Writing snippets](Writing-snippets.md).
 5. Check that your keyboard layout isn't one of the limits in [Keyboard layouts and languages](Keyboard-layouts-and-languages.md).
 6. Check the status badge, below.
@@ -15,7 +15,7 @@ Find what's going wrong below and try the fix. Still stuck? [Ask us](#get-help).
 
 Cause: Windows doesn't let a normal program send keys to, or watch keys in, a program that runs as administrator. Hastekey can't expand snippets in an elevated window, for example an installer, Task Manager or a terminal started with **Run as administrator**, unless Hastekey also runs as administrator.
 
-Fix: close the elevated program and start it normally, or start Hastekey as administrator too. Confirm by typing an abbreviation and pressing Space in that program.
+Fix: close the elevated program and start it normally, or start Hastekey as administrator too. Confirm by typing `//` and an abbreviation in that program.
 
 ## The status badge
 

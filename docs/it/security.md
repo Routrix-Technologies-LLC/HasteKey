@@ -16,7 +16,7 @@ This page answers the questions a security team asks before it approves Hastekey
 | Does it listen for connections? | No |
 | Where does it connect? | Three addresses. See [Network requirements](network.md) |
 | Telemetry, analytics or advertising? | None |
-| Does it need an account? | No |
+| Does it need an account? | No. A Routrix account is optional, to keep track of a license |
 | Where are snippets stored? | On the computer, in the user's profile, as plain text |
 | Does it read keystrokes? | Yes, in every program. See [Keyboard access](#keyboard-access) |
 | Does it update itself? | No. It opens the download page in the browser |

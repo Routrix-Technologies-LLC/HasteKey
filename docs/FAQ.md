@@ -12,7 +12,7 @@ You pay once, after a 14-day free trial. There's no subscription. The price is o
 
 ### Do I need an account?
 
-No. You install it and start typing.
+No. You install it and start typing. But a free Routrix account is an easy way to keep track of your license.
 
 ### Which computers does it work on?
 

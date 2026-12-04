@@ -18,11 +18,11 @@ Shows whether you are on the free trial or licensed, and holds the controls to e
 
 | Setting | Default | Effect |
 |---|---|---|
-| **After the abbreviation: press Space, Enter or punctuation** | On | Snippets fire after you type the abbreviation and then Space, Enter or punctuation. |
-| **After a prefix: type the prefix, then the abbreviation** | Off | Snippets fire the moment the last character of the abbreviation is typed. Uses the **Prefix (up to 2 characters)** box. |
+| **After the abbreviation: press Space, Enter or punctuation** | Off | Snippets fire after you type the abbreviation and then Space, Enter or punctuation. |
+| **After a prefix: type the prefix, then the abbreviation** | On, with the prefix `//` | Snippets fire the moment the last character of the abbreviation is typed. Uses the **Prefix (up to 2 characters)** box. |
 | **Punctuation (. , : ; ? ! -) also triggers** | On | Applies in the first mode, dimmed in the other. |
 | **Type the Space or punctuation again after the text** | On | Applies in the first mode, dimmed in the other. When off, the Space or punctuation you typed is erased and not replaced. |
-| **Only trigger at the start of a word** | On | The abbreviation must stand alone, so `hte` doesn't fire inside `fighter`. |
+| **Only trigger at the start of a word** | On | Applies when you don't use a prefix. The abbreviation must stand alone, so `hte` doesn't fire inside `fighter`. |
 
 ## Capital letters
 

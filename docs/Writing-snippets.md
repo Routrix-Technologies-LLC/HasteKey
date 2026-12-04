@@ -16,7 +16,7 @@ The dialog shows a warning, "Another snippet already uses this abbreviation.", i
 ## How an abbreviation is matched
 
 - Hastekey keeps only the last 32 characters you typed, in memory. It clears them when you press Enter or Space, click, switch windows, or press keys such as Esc and the arrow keys. Backspace removes the last character it has kept.
-- By default an abbreviation must stand alone. Typing `hte` doesn't fire inside the word `fighter`. To change this, clear **Only trigger at the start of a word** in **Edit** > **Settings** > **How snippets are triggered**.
+- Without a prefix, an abbreviation must stand alone unless you change that. Typing `hte` doesn't fire inside the word `fighter`. To change this, clear **Only trigger at the start of a word** in **Edit** > **Settings** > **How snippets are triggered**.
 - Hastekey can't see typing in a program it isn't allowed to reach. See [Troubleshooting](Troubleshooting.md#snippets-dont-expand-in-one-program).
 
 ## Choose how snippets are triggered
@@ -25,8 +25,8 @@ The dialog shows a warning, "Another snippet already uses this abbreviation.", i
 
 | Mode | How it works |
 |---|---|
-| **After the abbreviation: press Space, Enter or punctuation** (default) | Type the abbreviation, then press Space or Enter. **Punctuation (. , : ; ? ! -) also triggers** is ticked by default; clear it to allow only Space and Enter. **Type the Space or punctuation again after the text** puts the Space, Enter or punctuation mark you pressed back after your text. |
-| **After a prefix: type the prefix, then the abbreviation** | The snippet fires the moment the last character of the abbreviation is typed. The prefix can be up to 2 characters. The abbreviation you save doesn't include the prefix. |
+| **After the abbreviation: press Space, Enter or punctuation** | Type the abbreviation, then press Space or Enter. **Punctuation (. , : ; ? ! -) also triggers** is ticked by default; clear it to allow only Space and Enter. **Type the Space or punctuation again after the text** puts the Space, Enter or punctuation mark you pressed back after your text. |
+| **After a prefix: type the prefix, then the abbreviation** (default, with the prefix `//`) | Type `//sig` for the abbreviation `sig`. The snippet fires the moment the last character of the abbreviation is typed. The prefix can be up to 2 characters. The abbreviation you save doesn't include the prefix. |
 
 ### Prefix rules
 

@@ -1,6 +1,6 @@
 # Licensing and the trial
 
-You can try all of Hastekey free for 14 days. After that you buy it once. You don't need an account.
+You can try all of Hastekey free for 14 days. After that you buy it once. You don't need an account, but a free Routrix account is an easy way to keep track of your license.
 
 ## The free trial
 

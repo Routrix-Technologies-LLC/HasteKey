@@ -40,15 +40,15 @@ Windows may say "Windows protected your PC", and your antivirus may ask about Ha
    ![The Edit Snippet dialog with the abbreviation sig and a sign-off typed in](images/edit-signature.png)
 
 5. Choose **Save**.
-6. Click into another program, such as Notepad. Type `sig`, then press Space or Enter.
+6. Click into another program, such as Notepad. Type `//sig`.
 
-`sig` is replaced with your sign-off. By default Hastekey waits until you finish the abbreviation: nothing happens until you press Space, Enter, or one of `. , : ; ? ! -`. The Space, Enter or punctuation you pressed is typed again after your text. You can change both in **Edit** > **Settings** > **How snippets are triggered**. See [Writing snippets](Writing-snippets.md).
+`//sig` is replaced with your sign-off as soon as you type the last letter. The `//` in front is the prefix: it tells Hastekey that an abbreviation follows. You don't type it in the **Abbreviation** box. You can change the prefix, or use Space, Enter or punctuation after the abbreviation instead, in **Edit** > **Settings** > **How snippets are triggered**. See [Writing snippets](Writing-snippets.md).
 
 If nothing happens, go to [Troubleshooting](Troubleshooting.md).
 
 ## Check the status
 
-The footer of the Hastekey window shows **Active** when Hastekey is watching your typing and **Paused** when it isn't. It also shows the snippet count, how snippets are triggered ("after Space" or, in prefix mode, "prefix" followed by your prefix) and the last change you can undo. If it shows another word, see [Troubleshooting](Troubleshooting.md#the-status-badge).
+The footer of the Hastekey window shows **Active** when Hastekey is watching your typing and **Paused** when it isn't. It also shows the snippet count, how snippets are triggered ("prefix" followed by your prefix or, without a prefix, "after Space") and the last change you can undo. If it shows another word, see [Troubleshooting](Troubleshooting.md#the-status-badge).
 
 ## Update
 

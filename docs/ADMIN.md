@@ -21,7 +21,7 @@ These pages help you review, allow and manage Hastekey on company computers. The
 - It reads keystrokes in every program to find the user's abbreviations. It keeps the last 32 characters in memory, and never writes them to disk or sends them.
 - It connects to `license.routrix.tech` to start the trial and confirm the license. This can't be turned off.
 - It sends feedback only when a person chooses **Send**. You can turn feedback off with policy.
-- It has no telemetry, analytics or advertising, and needs no account.
+- It has no telemetry, analytics or advertising, and needs no account. A Routrix account is optional.
 
 ## Contact
 

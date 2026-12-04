@@ -1,6 +1,6 @@
 # Hastekey
 
-**Type a short abbreviation, get the full text.** Hastekey is a text expander for Windows. You save a snippet once, such as `sig` for your email sign-off, and from then on typing `sig` and pressing Space writes the whole thing for you, in the programs you use every day.
+**Type a short abbreviation, get the full text.** Hastekey is a text expander for Windows. You save a snippet once, such as `sig` for your email sign-off, and from then on typing `//sig` writes the whole thing for you, in the programs you use every day.
 
 Hastekey is made by [Routrix Technologies LLC](https://routrix.tech). Its website is [hastekey.routrix.tech](https://hastekey.routrix.tech).
 
@@ -14,7 +14,7 @@ Hastekey isn't out yet. Leave your email address at [hastekey.routrix.tech](http
 
 ## What it does
 
-- **Expands abbreviations as you type.** Type `addr` then Space and your full address appears. By default, Space, Enter and the punctuation marks `. , : ; ? ! -` all trigger a snippet. You can switch to a prefix such as `//` instead. [Read more](docs/Writing-snippets.md).
+- **Expands abbreviations as you type.** Type `//addr` and your full address appears the moment you finish. The `//` prefix is the default, and you can change it. Rather skip the prefix? A setting lets you type `addr` and press Space instead. [Read more](docs/Writing-snippets.md).
 - **Inserts live dates and times.** `{{date+3d}}` types the date three days from today, worked out at the moment you type it. [Read more](docs/Dynamic-text-and-actions.md).
 - **Does more than type.** A snippet can press keys such as Tab or Ctrl+B, pause, wait for you to press a key, paste a link or paste a picture.
 - **Keeps you in control of imports.** A snippet file from someone else can press keys on your computer, so Hastekey shows a **Review import** screen first and keeps those snippets turned off until you turn them on. [Read more](docs/Importing-and-exporting.md).
@@ -30,16 +30,16 @@ Hastekey isn't out yet. Leave your email address at [hastekey.routrix.tech](http
 
 ## Trial and price
 
-You can try everything free for 14 days. After that you pay once, and there's no subscription. The price is on [hastekey.routrix.tech](https://hastekey.routrix.tech). One license works on 2 computers. See [Licensing and the trial](docs/Licensing-and-the-trial.md).
+You can try everything free for 14 days. After that you pay once, and there's no subscription. The price is on [hastekey.routrix.tech](https://hastekey.routrix.tech). One license works on 2 computers. You don't need an account, but a free Routrix account is an easy way to keep track of your license. See [Licensing and the trial](docs/Licensing-and-the-trial.md).
 
 ## Quick start
 
 1. Install Hastekey and start it. Pick a look in the welcome dialog.
 2. Choose **New Snippet**.
 3. Type `sig` in **Abbreviation** and your sign-off in **Text**, then choose **Save**.
-4. Click into another program, such as Notepad. Type `sig` and press Space.
+4. Click into another program, such as Notepad. Type `//sig`.
 
-Your sign-off replaces `sig`. The full walk-through is in [Install and first run](docs/Install-and-first-run.md).
+Your sign-off replaces `//sig` as soon as you type the last letter. You don't need to press Space. The full walk-through is in [Install and first run](docs/Install-and-first-run.md).
 
 ## User guide
 
