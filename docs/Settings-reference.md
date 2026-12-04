@@ -16,7 +16,7 @@ Shows whether you are on the free trial or licensed, and holds the controls to e
 
 ## How snippets are triggered
 
-| Setting | Default | Effect |
+| Setting | Default (new install) | Effect |
 |---|---|---|
 | **After the abbreviation: press Space, Enter or punctuation** | Off | Snippets fire after you type the abbreviation and then Space, Enter or punctuation. |
 | **After a prefix: type the prefix, then the abbreviation** | On, with the prefix `//` | Snippets fire the moment the last character of the abbreviation is typed. Uses the **Prefix (up to 2 characters)** box. |

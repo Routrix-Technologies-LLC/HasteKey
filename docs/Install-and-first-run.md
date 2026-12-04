@@ -48,13 +48,13 @@ If nothing happens, go to [Troubleshooting](Troubleshooting.md).
 
 ## Check the status
 
-The footer of the Hastekey window shows **Active** when Hastekey is watching your typing and **Paused** when it isn't. It also shows the snippet count, how snippets are triggered ("prefix" followed by your prefix or, without a prefix, "after Space") and the last change you can undo. If it shows another word, see [Troubleshooting](Troubleshooting.md#the-status-badge).
+The footer of the Hastekey window shows **Active** when Hastekey is watching your typing and **Paused** when it isn't. It also shows the snippet count, how snippets are triggered ("prefix //" with the default prefix, or "after Space" in the other mode) and the last change you can undo. If it shows another word, see [Troubleshooting](Troubleshooting.md#the-status-badge).
 
 ## Update
 
 When you have a license, the answer to the regular license check also says whether a newer version is out. Hastekey then tells you, and **Update Now** in **Edit** > **Settings** > **Updates** opens the download in your browser. It never installs an update on its own. During the trial Hastekey has no update news, so look at [hastekey.routrix.tech](https://hastekey.routrix.tech).
 
-Run the new installer over the old version. It closes the running Hastekey and keeps your snippets and settings.
+Run the new installer over the old version. It closes the running Hastekey and keeps your snippets and settings, including how snippets are triggered: if you were using Space, Enter or punctuation before, you still are. Only a new install starts with the `//` prefix.
 
 ## Uninstall
 
