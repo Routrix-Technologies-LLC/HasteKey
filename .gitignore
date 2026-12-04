@@ -1,0 +1,26 @@
+# Operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Drafts and local scratch never belong in this repo
+*.tmp
+*.bak
+*.log
+/scratch/
+/drafts/
+
+# Build output and installers are published on the Releases page, not committed
+*.exe
+*.msi
+*.zip
+*.pdb

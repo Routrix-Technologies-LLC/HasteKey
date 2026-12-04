@@ -1,0 +1,34 @@
+name: Support question
+description: You need help using Hastekey.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please look at the Troubleshooting page and the FAQ first. Issues are public, so do not paste anything private. Never post your license key.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to do?
+      description: Describe the goal and what you tried.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Hastekey version
+      description: Choose Help > About Hastekey... to see it.
+      placeholder: "1.0.0"
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press the Windows key, type winver and press Enter.
+      placeholder: "Windows 11, version 24H2"
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics report (optional)
+      description: Choose Help > Copy diagnostics..., read the report, then paste it here if you are happy to share it.
+      render: text

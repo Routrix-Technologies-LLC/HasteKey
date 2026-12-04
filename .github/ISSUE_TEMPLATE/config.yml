@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/Routrix-Technologies-LLC/HasteKey/blob/main/SECURITY.md
+    about: Do not open a public issue. Email support@routrix.tech with a subject that starts with [SECURITY].
+  - name: Read the troubleshooting guide
+    url: https://github.com/Routrix-Technologies-LLC/HasteKey/blob/main/docs/Troubleshooting.md
+    about: Fixes for the most common problems.
