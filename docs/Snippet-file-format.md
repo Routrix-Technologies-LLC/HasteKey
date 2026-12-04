@@ -31,7 +31,7 @@ Unknown fields are ignored on reading. Hastekey rewrites the file in its own for
 ## Also accepted on import
 
 - A bare top-level array: `[ { "shortkey": "a", "text": "b" } ]`.
-- The older ShortKeys plain-text export: `<ITEM NAME>shortkey` on its own line, followed by the text on the next lines. Rich-text items are skipped.
+- The ShortKeys plain-text export, a `.txt` file (not ShortKeys' own `.shk` file, which Hastekey can't read): `<ITEM NAME>shortkey` on its own line, followed by the text on the next lines. Rich-text items are skipped.
 
 ## Generate a file with a script
 

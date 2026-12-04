@@ -12,7 +12,9 @@ Export always works, including after the free trial ends. The file format is des
 ## Import snippets
 
 1. Choose **File** > **Import Snippets...**. On an empty list you can choose **Import from a file** instead, and the welcome dialog has **Import your snippets**.
-2. Pick a Hastekey JSON file or an older ShortKeys plain-text export. Rich-text items in a ShortKeys export are skipped.
+2. Pick a Hastekey JSON file or a ShortKeys plain-text export (`.txt`). Rich-text items in a ShortKeys export are skipped.
+
+Hastekey can't open ShortKeys' own `.shk` files. Open ShortKeys, export your shortkeys as plain text, and import that file. In version 1.0.3, picking a `.shk` file imports nothing and shows no message.
 
 An import skips a snippet whose abbreviation is already in your list, or came earlier in the same file, so importing the same file twice doesn't add everything twice. The message after the import says how many snippets were added and how many were skipped.
 

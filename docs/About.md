@@ -6,6 +6,6 @@ We could have gone without, but we had grown too fond of typing three letters an
 
 Hastekey is made by [Routrix Technologies LLC](https://routrix.tech), which builds and sells software and gives away free tools.
 
-If you used a text expander before, you can bring your snippets with you: Hastekey imports Hastekey JSON files and the plain-text export from ShortKeys. See [Importing and exporting](Importing-and-exporting.md).
+If you used a text expander before, you can bring your snippets with you: Hastekey imports Hastekey JSON files and ShortKeys' plain-text export (a `.txt` file). It can't open ShortKeys' own `.shk` files: export your shortkeys to plain text in ShortKeys first. See [Importing and exporting](Importing-and-exporting.md).
 
 Questions or ideas? [Open an issue](https://github.com/Routrix-Technologies-LLC/HasteKey/issues/new/choose).

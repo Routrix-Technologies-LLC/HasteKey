@@ -86,7 +86,7 @@ Nearly. It can't type into a program that runs as administrator, because Windows
 
 ### Can I bring my snippets from another text expander?
 
-Yes, if it's ShortKeys: export your snippets as plain text there, then import that file. For other programs you'd have to [turn them into our file format](Snippet-file-format.md) first, which takes a small script.
+Yes, if it's ShortKeys: export your shortkeys as plain text there, then import that `.txt` file. Hastekey can't open ShortKeys' own `.shk` files, so the export step is needed. For other programs you'd have to [turn them into our file format](Snippet-file-format.md) first, which takes a small script.
 
 ### Why are some of my imported snippets turned off?
 
