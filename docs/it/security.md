@@ -2,8 +2,8 @@
 
 This page answers the questions a security team asks before it approves Hastekey. It is for security reviewers and risk assessors.
 
-**Applies to:** Hastekey 1.0.2
-**Last checked:** December 3, 2026
+**Applies to:** Hastekey 1.0.5
+**Last checked:** December 15, 2026
 
 ## At a glance
 
@@ -14,12 +14,12 @@ This page answers the questions a security team asks before it approves Hastekey
 | What rights does it need? | Those of the signed-in user. No administrator rights |
 | Services, drivers or scheduled tasks? | None |
 | Does it listen for connections? | No |
-| Where does it connect? | Three addresses. See [Network requirements](network.md) |
+| Where does it connect? | Four addresses. See [Network requirements](network.md) |
 | Telemetry, analytics or advertising? | None |
 | Does it need an account? | No. A Routrix account is optional, to keep track of a license |
 | Where are snippets stored? | On the computer, in the user's profile, as plain text |
 | Does it read keystrokes? | Yes, in every program. See [Keyboard access](#keyboard-access) |
-| Does it update itself? | No. It opens the download page in the browser |
+| Does it update itself? | Only when a person chooses Update now, then Restart now. It installs only a file signed by Routrix Technologies LLC that matches our signed license answer. Your IT team can turn update offers off |
 | Is it open source? | No |
 | Certifications, such as SOC 2 or ISO 27001? | None |
 | Independent audit or penetration test? | None |

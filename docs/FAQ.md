@@ -107,3 +107,7 @@ Hastekey uses it to open its own window. You can pick another shortcut in **Edit
 ### I found a bug, or I have an idea. Where do I tell you?
 
 In Hastekey, choose **Help** > **Feedback and bug report...**. You can also [write to us on GitHub](https://github.com/Routrix-Technologies-LLC/HasteKey/issues/new/choose). Both are public. For anything private, email support@routrix.tech.
+
+---
+
+*ShortKeys is a trademark of its owner. Hastekey is not affiliated with or endorsed by it; it only reads the plain-text export that ShortKeys makes.*

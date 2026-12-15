@@ -2,8 +2,8 @@
 
 This page lists every connection Hastekey makes. It is for network and security teams that manage firewalls, proxies and DNS filters.
 
-**Applies to:** Hastekey 1.0.2
-**Last checked:** December 3, 2026
+**Applies to:** Hastekey 1.0.5
+**Last checked:** December 15, 2026
 
 ## Connections Hastekey makes
 
@@ -12,6 +12,7 @@ All connections are outbound, and all come from `hastekey.exe`. Hastekey doesn't
 | FQDN | Protocol and port | When | What is sent | Required | If it's blocked |
 |---|---|---|---|---|---|
 | `license.routrix.tech` | HTTPS, TCP 443 | When Hastekey starts its trial, when someone activates or removes a key, about every 12 hours, and after wake, sign-in or reconnect if a check is due | The license request described below | Yes | The trial can't start and a key can't be activated. A licensed computer stops expanding snippets 14 days after its last successful check |
+| `routrix.tech` | HTTPS, TCP 443 | Hastekey 1.0.4 and later, only after a person chooses **Update now** | Nothing but the request for the installer file | No | The update can't download. Hastekey keeps working; the person can download the installer from the website instead |
 | `feedback.routrix.tech` | HTTPS, TCP 443 | Only after a person chooses **Send** | The report the person can read before sending | No | The report stays on the computer as a draft. Nothing else changes |
 | `time.cloudflare.com` | NTP, UDP 123 | Only when the license server can't be reached | A standard 48-byte time request | No | Nothing. Hastekey uses the times it already has |
 
@@ -30,6 +31,7 @@ The Routrix services run on Cloudflare. Their IP addresses are shared with other
 | Start or confirm the trial | `POST https://license.routrix.tech/v2/trial` | Less than 1 KB | When the trial starts, and again until the server has answered |
 | Confirm the license | `POST https://license.routrix.tech/v2/lease` | Less than 1 KB | About twice a day |
 | Remove a license | `POST https://license.routrix.tech/v2/release` | Less than 1 KB | When someone chooses **Remove License** |
+| Download an update | `GET https://routrix.tech/updates/hastekey/HastekeySetup-<version>.exe` | The installer, at most 512 MB | Once, after **Update now**. The address comes from the signed license answer and must start with `https://routrix.tech/updates/hastekey/` |
 | Send feedback | `POST https://feedback.routrix.tech/v1/reports` | At most 96 KB | Once per report. If it fails, up to 3 more tries with short pauses |
 
 While a computer has no valid answer from the license server, Hastekey asks again every 5 minutes.
@@ -37,6 +39,7 @@ While a computer has no valid answer from the license server, Hastekey asks agai
 **User agents**
 
 - License server: `Hastekey/<version> (license)`
+- Update download: `Hastekey/<version> (update)`
 - Feedback: `Hastekey/<version> (Windows <version>)`
 
 **What a license request contains**

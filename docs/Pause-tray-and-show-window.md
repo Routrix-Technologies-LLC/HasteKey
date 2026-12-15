@@ -37,9 +37,10 @@ By default, closing the window doesn't quit Hastekey. It keeps running in the no
 - Right-click the icon and choose **Exit**, or choose **File** > **Exit**, to quit completely.
 - Windows may hide the icon under the up arrow in the notification area. Drag it out to keep it visible.
 
-**Edit** > **Settings** > **Running in the background** has two options:
+**Edit** > **Settings** > **Running in the background** has three options:
 
 - **Closing the window keeps Hastekey running in the notification area**
+- **Minimizing the window hides Hastekey to the notification area**: off to start with. When it's on, minimizing takes Hastekey off the taskbar; click the icon or press the show-window shortcut to bring it back.
 - **Start Hastekey when I sign in (in the notification area)**
 
 When Hastekey starts at sign-in it starts hidden, in the notification area.

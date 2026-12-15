@@ -40,6 +40,7 @@ Shows whether you are on the free trial or licensed, and holds the controls to e
 ## Running in the background
 
 - **Closing the window keeps Hastekey running in the notification area**
+- **Minimizing the window hides Hastekey to the notification area**: off to start with. When it's on, minimizing takes Hastekey off the taskbar; click the icon or press the show-window shortcut to bring it back.
 - **Start Hastekey when I sign in (in the notification area)**
 
 See [Pause, the notification area and the show-window shortcut](Pause-tray-and-show-window.md).
@@ -51,7 +52,7 @@ Shows your version and, when there is one, the newer version. See [Update](Insta
 | Control | What it does |
 |---|---|
 | **Check for Updates** | Asks the license server, which also knows the newest version. Available once you have entered a license key. |
-| **Update Now** | Shown when a newer version is out. Opens the download in your browser. |
+| **Update Now** | Shown when a newer version is out. Downloads it and checks it is the signed file we published; choose **Restart now** to install it. A copy that wasn't installed with the installer opens the download in your browser instead. |
 
 Your IT team can turn update offers off.
 

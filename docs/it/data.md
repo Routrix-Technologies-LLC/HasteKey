@@ -2,8 +2,8 @@
 
 This page lists every file and registry value Hastekey creates. It is for administrators and security reviewers.
 
-**Applies to:** Hastekey 1.0.2
-**Last checked:** December 3, 2026
+**Applies to:** Hastekey 1.0.5
+**Last checked:** December 15, 2026
 
 ## Program files
 
@@ -23,7 +23,7 @@ This folder is in the roaming profile.
 | `snippets.json.bak` | A copy of the snippets | The first save of each session |
 | `snippets.json.broken` | A copy of a snippet file Hastekey couldn't read | Such a file is found |
 | `snippets.seal` | Hashes of the snippets that can press keys, wait, or paste. No readable text | Snippets are saved |
-| `settings.txt`, `theme.txt`, `theme-mode.txt`, `display.txt`, `timing.txt`, `tray.txt`, `hotkey.txt`, `show_hotkey.txt`, `updates.txt`, `hints.txt` | Settings, and which tips and update notices were shown | A setting changes or a tip is shown |
+| `settings.txt`, `theme.txt`, `theme-mode.txt`, `display.txt`, `timing.txt`, `tray.txt`, `hotkey.txt`, `show_hotkey.txt`, `updates.txt`, `hints.txt`, `effects.txt` | Settings, and which tips and update notices were shown | A setting changes or a tip is shown |
 | `license.txt` | The license key, as plain text | A key is activated |
 | `state.dat` | The signed answer from the license server and its times, encoded | The license server is first asked |
 | `trial.dat` | When the trial started | The trial starts |
@@ -41,6 +41,7 @@ The logs never hold snippets or typed text.
 | `%LOCALAPPDATA%\Hastekey\state-<tag>.dat` | A second copy of `state.dat` | With `state.dat` |
 | `%LOCALAPPDATA%\Hastekey\machine.id` | A random computer id | Only if the Windows MachineGuid can't be read |
 | `%TEMP%\Hastekey` | The user guide and license texts, for viewing | Someone opens them from Hastekey |
+| `%LOCALAPPDATA%\Hastekey\updates` | Hastekey 1.0.4 and later: a downloaded installer (`HastekeySetup-<version>.exe`), a partial download while it runs (`.part`), the installer's `install.log` and `tries.txt` (how often the install was tried). The folder is removed once the new version runs | Someone chooses **Update now** |
 
 ## Registry
 

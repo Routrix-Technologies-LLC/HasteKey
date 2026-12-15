@@ -9,3 +9,7 @@ Hastekey is made by [Routrix Technologies LLC](https://routrix.tech), which buil
 If you used a text expander before, you can bring your snippets with you: Hastekey imports Hastekey JSON files and ShortKeys' plain-text export (a `.txt` file). It can't open ShortKeys' own `.shk` files: export your shortkeys to plain text in ShortKeys first. See [Importing and exporting](Importing-and-exporting.md).
 
 Questions or ideas? [Open an issue](https://github.com/Routrix-Technologies-LLC/HasteKey/issues/new/choose).
+
+---
+
+*ShortKeys is a trademark of its owner. Hastekey is not affiliated with or endorsed by it; it only reads the plain-text export that ShortKeys makes.*

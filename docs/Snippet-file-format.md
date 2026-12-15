@@ -51,3 +51,7 @@ Then choose **File** > **Import Snippets...**. Snippets that press keys, wait, o
 - **Bulk Edit** won't save while the JSON has errors.
 - `snippets.seal` is Hastekey's own bookkeeping. Don't edit it. See [Importing and exporting](Importing-and-exporting.md#when-the-snippet-file-changes-outside-hastekey).
 - An older build of Hastekey ignores `enabled`, so a snippet you turned off is on again there.
+
+---
+
+*ShortKeys is a trademark of its owner. Hastekey is not affiliated with or endorsed by it; it only reads the plain-text export that ShortKeys makes.*

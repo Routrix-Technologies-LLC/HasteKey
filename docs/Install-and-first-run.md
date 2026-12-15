@@ -52,7 +52,7 @@ The footer of the Hastekey window shows **Active** when Hastekey is watching you
 
 ## Update
 
-When you have a license, the answer to the regular license check also says whether a newer version is out. Hastekey then tells you, and **Update Now** in **Edit** > **Settings** > **Updates** opens the download in your browser. It never installs an update on its own. During the trial Hastekey has no update news, so look at [hastekey.routrix.tech](https://hastekey.routrix.tech).
+When you have a license, the answer to the regular license check also says whether a newer version is out. Hastekey then tells you. Choose **Update now** (in the notice, or in **Edit** > **Settings** > **Updates**): Hastekey downloads the new version while you work and checks that it is the file we published, signed by Routrix Technologies LLC. Choose **Restart now** to install it; your snippets and settings stay. It never installs an update on its own. During the trial Hastekey has no update news, so look at [hastekey.routrix.tech](https://hastekey.routrix.tech).
 
 Run the new installer over the old version. It closes the running Hastekey and keeps your snippets and settings, including how snippets are triggered: if you were using Space, Enter or punctuation before, you still are. Only a new install starts with the `//` prefix.
 

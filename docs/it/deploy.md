@@ -2,8 +2,8 @@
 
 This page covers installation, policy settings and removal. It is for administrators who manage Windows computers.
 
-**Applies to:** Hastekey 1.0.2
-**Last checked:** December 3, 2026
+**Applies to:** Hastekey 1.0.5
+**Last checked:** December 15, 2026
 
 ## Before you start
 

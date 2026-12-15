@@ -5,7 +5,9 @@ This page explains how to move snippets in and out of Hastekey, and how Hastekey
 ## Export your snippets
 
 1. Choose **File** > **Export Snippets...**.
-2. Choose a place and a file name. Hastekey saves a `snippets.json` file.
+2. Pick what goes in the file. Every snippet is ticked to start with. Tick or untick a whole category, or choose
+   **Show** next to a category to pick single snippets in it. **Select all** and **Select none** do what they say.
+3. Choose **Export**, then a place and a file name. Hastekey saves a `snippets.json` file with the snippets you picked.
 
 Export always works, including after the free trial ends. The file format is described in [Snippet file format](Snippet-file-format.md).
 
@@ -86,3 +88,7 @@ Copying your own `snippets.json` to another computer counts as a change outside 
 ## Back up your snippets
 
 The first save of each session copies `snippets.json` to `snippets.json.bak`, so a bad edit or import can be recovered even after you close the app. Export a copy now and then for a backup you control. See [Privacy and your data](Privacy-and-your-data.md) for the folder.
+
+---
+
+*ShortKeys is a trademark of its owner. Hastekey is not affiliated with or endorsed by it; it only reads the plain-text export that ShortKeys makes.*
